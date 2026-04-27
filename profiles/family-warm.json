@@ -1,0 +1,73 @@
+{
+  "id": "family-warm",
+  "label": "Huashu Family Warm",
+  "category": "family-memory",
+  "description": "家庭纪念片暖感预设：暖米金标题、柔和卡片、慢节奏转场、重点图停留更久。",
+  "tokens": {
+    "palette": {
+      "bg": "#0a0d14",
+      "text": "#f8f6f2",
+      "muted": "rgba(248,246,242,0.72)",
+      "eyebrow": "rgba(255,234,214,0.86)",
+      "accent": "#efbd8f",
+      "accentSoft": "#ffe0c3",
+      "captionPanel": "rgba(11,14,22,0.42)",
+      "titleOverlayTop": "rgba(10,13,20,0.18)",
+      "titleOverlayBottom": "rgba(10,13,20,0.84)",
+      "imageOverlayFocus": "linear-gradient(180deg, rgba(10,13,20,0.08) 0%, rgba(10,13,20,0.16) 36%, rgba(10,13,20,0.78) 100%)",
+      "imageOverlayGallery": "linear-gradient(180deg, rgba(10,13,20,0.06) 0%, rgba(10,13,20,0.04) 42%, rgba(10,13,20,0.54) 100%)",
+      "outroBg": "linear-gradient(180deg, rgba(14,18,28,0.98) 0%, rgba(8,10,16,1) 100%)"
+    },
+    "title": {
+      "eyebrow": "FAMILY MEMORY · GROWING UP",
+      "weight": 900,
+      "letterSpacing": "0.16em",
+      "size": 64,
+      "coverNoteSize": 24,
+      "coverNotePanel": "linear-gradient(180deg, rgba(12,16,24,0.56) 0%, rgba(12,16,24,0.34) 100%)"
+    },
+    "caption": {
+      "textSize": 34,
+      "weight": 800,
+      "radius": 24,
+      "paddingX": 24,
+      "paddingY": 18
+    },
+    "outro": {
+      "eyebrow": "MEMORY TO KEEP",
+      "titleSize": 52,
+      "bodySize": 24,
+      "bodyText": "这一岁的温柔、热闹与陪伴，都被我们安静收进这份成长纪念。"
+    },
+    "motion": {
+      "titleZoomBase": 1.05,
+      "titleZoomPop": 0.02,
+      "galleryZoom": [1, 1.05],
+      "focusZoom": [1.03, 1.12]
+    },
+    "timing": {
+      "imageDurationFrames": 58,
+      "focusExtraFrames": 22,
+      "oddImageTrimFrames": 2,
+      "transitionFrames": 12,
+      "titleDurationFrames": 66,
+      "outroDurationFrames": 42
+    }
+  },
+  "copy": {
+    "title": "把这一岁的温柔与热闹，认真收藏",
+    "coverNote": "笑声、陪伴和那些被抱在怀里的小瞬间，\n都会慢慢长成以后最柔软的回忆。",
+    "outroText": "这一岁的每一次回头看，\n都会重新想起今天被认真爱着的样子。"
+  },
+  "shotPlan": {
+    "focusImageIndexes": [1, 4, 7, 10, 13],
+    "captionMode": "focus-only",
+    "captionTemplate": [
+      "这一刻，被全家人的目光轻轻围住",
+      "把成长认真留住，也把幸福慢慢放大",
+      "这一岁的可爱和热闹，值得被反复回看",
+      "被家人拥抱着长大的样子，最让人心软",
+      "把今天的笑和光，留给以后的每一次想念"
+    ]
+  }
+}

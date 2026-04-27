@@ -1,0 +1,73 @@
+{
+  "id": "editorial-clean",
+  "label": "Editorial Clean",
+  "category": "editorial-memory",
+  "description": "简约编辑感预设：冷白底片层、轻字幕、节奏更克制，适合静物、家居、生活环境照。",
+  "tokens": {
+    "palette": {
+      "bg": "#f3efe8",
+      "text": "#182028",
+      "muted": "rgba(24,32,40,0.62)",
+      "eyebrow": "rgba(24,32,40,0.72)",
+      "accent": "#9a7b62",
+      "accentSoft": "#efe3d7",
+      "captionPanel": "rgba(255,255,255,0.64)",
+      "titleOverlayTop": "rgba(243,239,232,0.10)",
+      "titleOverlayBottom": "rgba(24,32,40,0.48)",
+      "imageOverlayFocus": "linear-gradient(180deg, rgba(243,239,232,0.04) 0%, rgba(243,239,232,0.02) 34%, rgba(24,32,40,0.44) 100%)",
+      "imageOverlayGallery": "linear-gradient(180deg, rgba(243,239,232,0.02) 0%, rgba(243,239,232,0.00) 48%, rgba(24,32,40,0.24) 100%)",
+      "outroBg": "linear-gradient(180deg, rgba(245,241,235,0.98) 0%, rgba(236,230,220,1) 100%)",
+      "coverNotePanel": "linear-gradient(180deg, rgba(255,255,255,0.76) 0%, rgba(255,255,255,0.58) 100%)"
+    },
+    "title": {
+      "eyebrow": "EDITORIAL MEMORY · HOME FRAMES",
+      "weight": 800,
+      "letterSpacing": "0.14em",
+      "size": 78,
+      "coverNoteSize": 26
+    },
+    "caption": {
+      "textSize": 30,
+      "weight": 650,
+      "radius": 18,
+      "paddingX": 20,
+      "paddingY": 14
+    },
+    "outro": {
+      "eyebrow": "STILL, SOFT, REMEMBERED",
+      "titleSize": 48,
+      "bodySize": 22,
+      "bodyText": "把日常里那些不声张的温柔，整理成一段可以反复回看的家常记忆。"
+    },
+    "motion": {
+      "titleZoomBase": 1.02,
+      "titleZoomPop": 0.01,
+      "galleryZoom": [1, 1.03],
+      "focusZoom": [1.01, 1.07]
+    },
+    "timing": {
+      "imageDurationFrames": 54,
+      "focusExtraFrames": 18,
+      "oddImageTrimFrames": 2,
+      "transitionFrames": 8,
+      "titleDurationFrames": 60,
+      "outroDurationFrames": 36
+    }
+  },
+  "copy": {
+    "title": "把安静的日常，整理成可以回看的片段",
+    "coverNote": "光线、房间、被看见的小动作，\n有时比热闹更能留下生活的真实温度。",
+    "outroText": "这些被认真看见的日常，\n会慢慢变成以后最想念的画面。"
+  },
+  "shotPlan": {
+    "focusImageIndexes": [2, 5, 8, 11, 14],
+    "captionMode": "focus-only",
+    "captionTemplate": [
+      "把光线停在这里，也把情绪留在这里",
+      "安静的生活感，往往最容易被反复想起",
+      "被留住的不是场面，是那一刻刚好的氛围",
+      "这些不起眼的小画面，才最像真实的日常",
+      "回看时会发现，温柔常常就藏在这些细节里"
+    ]
+  }
+}

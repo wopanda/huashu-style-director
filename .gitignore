@@ -1,0 +1,8 @@
+node_modules/
+out/
+public/case/images/*
+!public/case/images/.gitkeep
+case/images/*
+!case/images/.gitkeep
+case/*.json
+!case/.gitkeep

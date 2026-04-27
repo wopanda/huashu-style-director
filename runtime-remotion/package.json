@@ -1,0 +1,15 @@
+{
+  "name": "huashu-style-director-runtime",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "render": "node scripts/render-mixcut.mjs"
+  },
+  "dependencies": {
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "remotion": "4.0.434",
+    "@remotion/cli": "4.0.434",
+    "@remotion/transitions": "4.0.434"
+  }
+}
